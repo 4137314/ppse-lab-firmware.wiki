@@ -1,4 +1,4 @@
-# 📚 Standard di Documentazione Tecnica (holos/)
+# 📚 Standard di Documentazione Tecnica
 
 Per garantire che la pipeline automatica (**Issue #7**) generi correttamente il sito web e il report PDF, tutti i membri del team devono seguire questo standard basato su **Doxygen**.
 
